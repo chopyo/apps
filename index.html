@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Radar IA — Noticias del mercado</title>
+  <style>
+    :root { --bg:#0b1020; --card:#121a31; --text:#e8ecff; --muted:#a9b3d9; --link:#7cc4ff; --accent:#5eead4; }
+    body { font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; background: linear-gradient(180deg,#0b1020,#0d1430); color: var(--text); margin:0; }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 28px 16px 56px; }
+    h1 { margin:0 0 8px; font-size: clamp(1.5rem,3.5vw,2.3rem); }
+    p.lead { color: var(--muted); margin: 0 0 22px; }
+    nav { display:flex; gap:10px; flex-wrap:wrap; margin: 0 0 24px; }
+    nav a { background:#1b2647; padding:8px 12px; border-radius:999px; color:var(--link); text-decoration:none; font-size:.9rem; }
+    .card { background: var(--card); border: 1px solid #26345f; border-radius: 14px; padding: 16px; margin: 12px 0; }
+    .meta { color: var(--muted); font-size: .9rem; margin-bottom: 8px; }
+    .tag { color:#03131a; background: var(--accent); font-weight:700; border-radius:8px; padding:2px 8px; font-size:.75rem; margin-left:8px; }
+    a.news { color: var(--link); font-weight: 600; text-decoration: none; }
+    a.news:hover { text-decoration: underline; }
+    footer { margin-top: 28px; color: var(--muted); font-size:.9rem; }
+    code { background:#0f1730; padding:2px 6px; border-radius:6px; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <h1>Radar IA: principales noticias de mercado</h1>
+    <p class="lead">Selección navegable de titulares relevantes para estrategia, inversión e infraestructura IA (actualizado: 4 de mayo de 2026, UTC).</p>
+
+    <nav>
+      <a href="#openai">OpenAI</a>
+      <a href="#bigtech">Big Tech</a>
+      <a href="#defensa">Defensa</a>
+      <a href="#infra">Infraestructura</a>
+    </nav>
+
+    <section id="openai">
+      <div class="card">
+        <div class="meta">27 abr 2026 · Reuters (vía Investing) <span class="tag">Mercado</span></div>
+        <a class="news" target="_blank" rel="noopener" href="https://www.investing.com/news/stock-market-news/microsoft-to-end-exclusive-license-for-openais-technology-4638956">OpenAI rompe la exclusividad con Microsoft para abrir ventas vía AWS/Google Cloud</a>
+      </div>
+      <div class="card">
+        <div class="meta">17 mar 2026 · Reuters (vía Investing) <span class="tag">Sector público</span></div>
+        <a class="news" target="_blank" rel="noopener" href="https://www.investing.com/news/stock-market-news/openai-to-sell-ai-to-us-agencies-through-amazon-cloud-unit-the-information-reports-4565786">OpenAI venderá IA a agencias de EE. UU. a través de AWS</a>
+      </div>
+    </section>
+
+    <section id="bigtech">
+      <div class="card">
+        <div class="meta">21 abr 2026 · Reuters (vía Investing) <span class="tag">Capital</span></div>
+        <a class="news" target="_blank" rel="noopener" href="https://ca.investing.com/news/stock-market-news/factboxfrom-openai-to-nvidia-firms-channel-billions-into-ai-infrastructure-as-demand-booms-4576670">Factbox: miles de millones fluyen a infraestructura IA (Amazon, Anthropic, Google, Nvidia)</a>
+      </div>
+      <div class="card">
+        <div class="meta">14 ene 2026 · Reuters (vía Investing) <span class="tag">Chips/Compute</span></div>
+        <a class="news" target="_blank" rel="noopener" href="https://www.investing.com/news/stock-market-news/openai-to-buy-compute-capacity-from-startup-cerebras-for-around-10-billion-wsj-reports-4448056">OpenAI firma acuerdo de cómputo de gran escala con Cerebras</a>
+      </div>
+    </section>
+
+    <section id="defensa">
+      <div class="card">
+        <div class="meta">1 may 2026 · AP <span class="tag">Geopolítica IA</span></div>
+        <a class="news" target="_blank" rel="noopener" href="https://apnews.com/article/060cecf836c4cebcf012a3ceb5333f2c">Pentágono cierra acuerdos de IA con 7 compañías (OpenAI, Google, Microsoft, AWS, Nvidia, SpaceX, Reflection)</a>
+      </div>
+    </section>
+
+    <section id="infra">
+      <div class="card">
+        <div class="meta">1 may 2026 · Reuters (vía MarketScreener) <span class="tag">Enterprise</span></div>
+        <a class="news" target="_blank" rel="noopener" href="https://www.marketscreener.com/news/pentagon-reaches-agreements-with-leading-ai-companies-ce7f58d9da8bf221">Acuerdos para desplegar capacidades IA en redes clasificadas del DoD</a>
+      </div>
+    </section>
+
+    <footer>
+      URL local del archivo: <code>./index.html</code>.<br/>
+      Para URL pública: sigue <code>PUBLISH_GITHUB.md</code> y publícalo con GitHub Pages (ejemplo: <code>https://TU-USUARIO.github.io/apps/</code>).
+    </footer>
+  </main>
+</body>
+</html>
